@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ER Diagram Project</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background-color: #131921;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 1.5em;
+      font-weight: bold;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 20px auto;
+      padding: 20px;
+    }
+    h2 {
+      color: #131921;
+      margin-bottom: 10px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      margin-bottom: 20px;
+      transition: transform 0.2s ease-in-out;
+    }
+    .card:hover {
+      transform: scale(1.02);
+    }
+    .card img {
+      width: 100%;
+      max-width: 700px;
+      display: block;
+      margin: 0 auto;
+      border-radius: 8px;
+    }
+    ol {
+      line-height: 1.8;
+      padding-left: 20px;
+    }
+    .button {
+      display: inline-block;
+      background: #ff9900;
+      color: #111;
+      padding: 10px 20px;
+      margin-top: 10px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .button:hover {
+      background: #f0c14b;
+    }
+  </style>
+</head>
+<body>
+  <header>My ER Diagram Project</header>
+  <div class="container">
+    <div class="card">
+      <h2>Steps to Create an ER Diagram</h2>
+      <ol>
+        <li>Identify Entities (e.g., Student, Course, Instructor, Department).</li>
+        <li>Identify Attributes (e.g., StudentID, Name, Phone, CourseID, Title).</li>
+        <li>Identify Relationships (e.g., Student ENROLLS in Course, Instructor TEACHES Course).</li>
+        <li>Define Cardinality (e.g., 1:N between Student and Course).</li>
+        <li>Draw the ER Diagram.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h2>Sample ER Diagram</h2>
+      <img src="ER Diagram.jpg" alt="Sample ER Diagram">
+      <p>This ER diagram follows proper database modeling principles.</p>
+    </div>
+  </div>
+</body>
+</html>
